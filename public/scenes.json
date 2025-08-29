@@ -1,0 +1,111 @@
+[
+  {
+    "id": 1,
+    "script": "Orang-orang sering berdebat soal arah patung ni: apakah na simbol perlawanan, masa depan, atau sekadar gaya sang pemimpin saat beraksi. Sikki sendiri punya banyak pertanyaan—kenapa sikki ada di sini? Kenapa patung-patung Tuanku selalu digambarkan menunggang sikki?\n\nSeringkali, orang lupa bercerita tentang peran sikki. Padahal, tanpa sikki, mungkin Tuanku tae bisa menaklukkan gunung, menyeberangi sungai, atau memimpin perang. Mungkin itulah sebabnya pematung menggambarkan kami sama-sama—karena hubungan kami istimewa. Tae semua orang bisa menunggang kuda, dan tae semua kuda bisa diajak berperang.\n\nMau tau kenapa kuda penting, ki?",
+    "media": [
+      {
+        "type": "video",
+        "filePath": "/videos/Scene-1.mp4",
+        "description": "Berikut adalah video yang menunjukkan apa yang ditunjuk oleh Tuanku Sultan Hasanuddin."
+      }
+    ],
+    "yesAction": {
+      "type": "nextScene",
+      "target": 2
+    },
+    "noAction": {
+      "type": "nextScene",
+      "target": 2
+    }
+  },
+  {
+    "id": 2,
+    "script": "Memang benar, kuda bukan sekadar hewan tunggangan. Dalam sejarah, kuda adalah simbol kekuatan, kecepatan, dan ketahanan. Tanpa kuda, banyak perang tae akan bisa dimenangkan, banyak perjalanan tae akan bisa diselesaikan.\n\nSikki sendiri merasakan betapa pentingnya peran sikki dalam mendukung Tuanku Sultan Hasanuddin. Tanpa sikki, mungkin beliau tae akan bisa memimpin dengan gagah berani seperti yang digambarkan dalam patung ni.\n\nMau tau kenapa kuda penting, ki?",
+    "media": [
+      {
+        "type": "video",
+        "filePath": "/videos/Scene-2.mp4",
+        "description": "Berikut adalah video yang menjelaskan mengapa kuda begitu penting dalam sejarah dan peran mereka dalam perang."
+      },
+      {
+        "type": "pdf",
+        "filePath": "/Scene-2-Book.pdf",
+        "description": "Berikut adalah dokumen lengkap tentang peran kuda dalam sejarah dan hubungannya dengan Sultan Hasanuddin."
+      }
+    ],
+    "yesAction": {
+      "type": "navigate",
+      "target": "/tenri"
+    },
+    "noAction": {
+      "type": "stayInScene"
+    }
+  },
+  {
+    "id": 3,
+    "script": "Ironisnya, peran sikki sering terlupakan. Padahal sikki berdiri di titik strategis, tempat orang-orang bisa mengenang sejarah dan merasa bangga. Lucunya, setiap masa memberi pijakan sikki warna berbeda—kadang hijau, biru, merah—entah apa maksudnya. Yang jelas, sikki tae sekadar hiasan taman.\n\nMeskipun, iya, kadang kami cuma jadi dekorasi. Teman-teman sikki juga begitu—berdiri tegak di taman, di halaman gedung besar. Polanya selalu sama, di mana pun: taman, bangunan penting, lalu di tengahnya patung kuda dan penunggangnya. Seolah-olah sejarah kami saling terhubung, melintasi batas negara dan waktu.\n\nMungkin seniman yang membuat sikki terinspirasi dari patung-patung pahlawan di Eropa, lalu memadukannya dengan sosok Tuanku. Tapi lucunya, beberapa teman kuda sikki malah membawa penunggang yang dulu adalah musuh Tuanku. Sikki ingat betul—kami pernah dibawa ke medan perang untuk melawan orang-orang na, yang kulit dan rambutnya terang, seperti tae pernah terpapar matahari.\n\nTapi di tengah perang na, sikki juga bertemu kuda-kuda mereka. Kami sempat saling mengenal, sebelum akhirnya harus saling menerjang. Ironis, iya? Sesama kuda, tapi ikut dalam perang yang tae milik kami.\n\nMau tahu patung-patung teman sikki dan Tuannya, ki?",
+    "media": [
+      {
+        "type": "video",
+        "filePath": "/videos/Scene-3.mp4",
+        "description": "Berikut adalah video yang menunjukkan patung-patung teman kuda sikki dan Tuannya dari berbagai tempat."
+      }
+    ],
+    "yesAction": {
+      "type": "nextScene",
+      "target": 4
+    },
+    "noAction": {
+      "type": "stayInScene"
+    }
+  },
+  {
+    "id": 4,
+    "script": "Sikki bisa tunjukkan gambarnya—teman sikki sempat kirim lewat telepati. Sikki ingin kalian mengenal mereka juga. Siapa tahu, cerita kami saling terhubung. Tapi sikki tetap bertanya-tanya—kenapa tae diletakkan di hutan, tempat kuda seharusnya hidup? Meski sekarang sikki cuma batu, bentuk sikki masih seekor kuda.\n\nSebenarnya… sikki benci taman. Kuda tae hidup di taman. Tapi sikki patung. Tapi sikki kuda. Sikki bingung! Mungkin, pada akhirnya, sikki dan Tuanku di atas sana hanyalah bagian dari proyek pertamanan kota Makassar.\n\nMengapa sikki hidup di taman, ki?",
+    "media": [
+      {
+        "type": "video",
+        "filePath": "/videos/Scene-4.mp4",
+        "description": "Berikut adalah video yang menjelaskan mengapa sikki hidup di taman dan bukan di hutan."
+      }
+    ],
+    "yesAction": {
+      "type": "nextScene",
+      "target": 5
+    },
+    "noAction": {
+      "type": "stayInScene"
+    }
+  },
+  {
+    "id": 5,
+    "script": "Tapi lebih dari na—coba kalian perhatikan—pose kami tae sembarang gaya. Patung-patung kuda seperti kami dibuat dengan simbolik, tae untuk sekadar tampil keren di Instagram.\n\nPernahkah kalian bayangkan, betapa sulitnya membentuk patung kuda? Tae mungkin dibuat tanpa makna. Setiap detail punya arti, karena kami tae hanya patung, kami bagian dari Tuanku. Kami satu cerita, satu jejak sejarah.\n\nMau tahu arti pose patung kuda, ki?",
+    "media": [
+      {
+        "type": "audio",
+        "filePath": "/Scene-5.mp3",
+        "description": "Berikut adalah audio yang menjelaskan arti pose patung kuda dan makna simbolik di balik setiap detail."
+      }
+    ],
+    "yesAction": {
+      "type": "nextScene",
+      "target": 6
+    },
+    "noAction": {
+      "type": "stayInScene"
+    }
+  },
+  {
+    "id": 6,
+    "script": "Nah, di tempat ni, semua orang yang datang ke sini bisa melihat kegagahan Sultan Hasanuddin. Sikki melihat anak-anak berlarian, orang tua bercerita, dan wisatawan mengambil foto. Mereka memandang kami dan mengenang masa lalu. Mungkin. Atau kadang cuma sebagai sandaran duduk. Karena sikki dari beton. Sikki tae pernah bergerak. Kaki sikki terpatri di atas fondasi biru dan putih ni. Tapi dalam diam sikki, sikki terus bermimpi. Tapi sikki bertahan, karena sang pembisik.\n\nMaukah sikki ajak kalian ke tempat si pembisik, ki?",
+    "media": [],
+    "yesAction": {
+      "type": "navigate",
+      "target": "/tenri"
+    },
+    "noAction": {
+      "type": "navigate",
+      "target": "/"
+    }
+  }
+]
